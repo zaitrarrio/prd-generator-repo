@@ -1,0 +1,17 @@
+{
+  "name": "prd-generator",
+  "owner": {
+    "name": "advancedaidotai"
+  },
+  "metadata": {
+    "description": "Turn a design conversation into an implementation-ready PRD plus a downstream agent execution kit. Convention-agnostic: discovers and inherits each project's own rules.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "prd-generator",
+      "source": "./plugins/prd-generator",
+      "description": "Conversation -> PRD/spec + execution kit (CLAUDE.md / AGENTS.md / task graph). Routes by concept archetype and inherits the host project's conventions instead of imposing any."
+    }
+  ]
+}

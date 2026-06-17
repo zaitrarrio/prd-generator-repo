@@ -1,0 +1,11 @@
+{
+  "name": "prd-generator",
+  "version": "0.1.0",
+  "description": "Turn a brainstorming or design conversation into an implementation-ready PRD/functional spec plus an execution kit (CLAUDE.md / AGENTS.md / task graph) for Claude Code or Cursor. Routes the spec shape and build strategy by concept archetype, and carries no project-specific conventions of its own: it discovers and inherits the host repo's rules and asks when something load-bearing is unspecified.",
+  "author": {
+    "name": "advancedaidotai"
+  },
+  "keywords": ["prd", "spec", "planning", "agent-skills", "claude-code", "cursor", "scaffolding"],
+  "homepage": "https://github.com/advancedaidotai/prd-generator",
+  "license": "MIT"
+}
